@@ -1,0 +1,24 @@
+{
+  "logging": { "level": "info" },
+  "browser": {
+    "headless": true,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "viewport": { "width": 1280, "height": 800 },
+    "timeout_seconds": 30
+  },
+  "schedule": {
+    "business_hours_only": true,
+    "start_hour": 9,
+    "end_hour": 17
+  },
+  "storage": {
+    "type": "sqlite",
+    "location": "state.db"
+  },
+  "search": { "max_profiles": 25 },
+  "stealth": {
+    "enable_human_delays": true,
+    "min_delay_ms": 100,
+    "max_delay_ms": 1200
+  }
+}
